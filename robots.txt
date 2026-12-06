@@ -1,0 +1,6 @@
+# robots.txt — Fundación Chibuzú
+User-agent: *
+Allow: /
+Disallow: /gracias
+
+Sitemap: https://fundacion-chibuzu-2026.netlify.app/sitemap.xml

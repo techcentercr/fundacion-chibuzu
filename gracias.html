@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>¡Gracias! — Fundación Chibuzú</title>
+  <meta name="description" content="Gracias por tu donación, suscripción o interés en el voluntariado de la Fundación Chibuzú." />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+      <link rel="preload" as="image" href="photos/hero-naciente-1200w.webp" fetchpriority="high" />
+<link rel="icon" type="image/png" href="photos/logo-chibuzu.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="photos/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="photos/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#2B3A47" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Chibuzú" /><script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ocean: { DEFAULT:'#2B3A47', light:'#3A4D5C', deep:'#1A2730' },
+            forest: { DEFAULT:'#3B5D4E', light:'#4F7A66', deep:'#244032' },
+            river: { DEFAULT:'#4A8A8C', light:'#6BA5A6', deep:'#346164' },
+            sand: { DEFAULT:'#EDEFF2', warm:'#E6E2D8', mist:'#E4E8EA' },
+            terracotta: { DEFAULT:'#B87333', light:'#D08A4C', deep:'#8F5621' },
+            gold: { DEFAULT:'#D4AF37', deep:'#A8842B' },
+            ink: { DEFAULT:'#1F252A', soft:'#5A6670' },
+          },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'sans-serif'],
+            body: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    .text-gradient-gold{background:linear-gradient(135deg,#D4AF37 0%,#A8842B 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  </style>
+  <!-- Analytics: Plausible (privacy-friendly, sin cookies, cumple Ley 8968). Dominio placeholder: reemplazar '【tu-dominio】.com' por el real registrado en plausible.io -->
+  <script defer data-domain="【tu-dominio】.com" src="https://plausible.io/js/script.js"></script>
+</head>
+<body class="bg-sand text-ink font-body min-h-screen flex items-center justify-center px-5 py-20">
+  <a href="#main" class="skip-link sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[200] focus:bg-ocean focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg">Saltar al contenido</a>
+  <main class="max-w-xl w-full text-center">
+    <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-gradient-to-br from-gold to-gold-deep flex items-center justify-center shadow-2xl shadow-gold/40">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" class="w-10 h-10"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="inline-flex items-center gap-2 bg-forest/10 border border-forest/20 rounded-full px-4 py-1.5 mb-5 text-xs font-medium text-forest">
+      <span class="w-2 h-2 rounded-full bg-forest"></span>
+      <span lang="es">Confirmación recibida</span><span lang="en">Confirmation received</span>
+    </div>
+    <h1 class="font-display font-bold text-4xl sm:text-5xl text-gradient-gold leading-tight mb-5">
+      <span lang="es">¡Gracias por sumarte al agua!</span><span lang="en">Thank you for joining the water cause!</span>
+    </h1>
+    <p class="text-ink-soft text-lg leading-relaxed mb-8">
+      <span lang="es">Hemos registrado tu mensaje. Cada gota cuenta: con tu apoyo seguimos protegiendo nacientes, ríos y comunidades en Costa Rica. Te contactaremos pronto con los próximos pasos.</span><span lang="en">We have registered your message. Every drop counts: with your support we keep protecting springs, rivers and communities in Costa Rica. We'll contact you soon with the next steps.</span>
+    </p>
+    <a href="index.html" class="inline-flex items-center gap-2 bg-ocean hover:bg-ocean-deep text-white font-semibold px-7 py-4 rounded-full transition shadow-lg shadow-ocean/30">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="w-5 h-5"><path d="M19 12H5M12 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span lang="es">Volver al inicio</span><span lang="en">Back to home</span>
+    </a>
+  </main>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch(() => {});
+      });
+    }
+  </script>
+
+  <!-- Banner de consentimiento de cookies -->
+  <div id="cookieBanner" class="fixed bottom-0 left-0 right-0 z-[180] bg-ocean-deep text-white p-4 shadow-2xl hidden">
+    <div class="max-w-5xl mx-auto px-5 flex flex-col sm:flex-row items-center gap-4">
+      <div class="flex-1 text-sm text-white/90">
+        <span lang="es">Usamos cookies de análisis (Google Analytics) para entender cómo se usa el sitio y mejorarlo. Puedes aceptar o rechazar. <a href="privacy.html" class="underline hover:text-gold">Más información</a>.</span>
+        <span lang="en">We use analytics cookies (Google Analytics) to understand how the site is used and improve it. You can accept or decline. <a href="privacy.html" class="underline hover:text-gold">More info</a>.</span>
+      </div>
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <button id="cookieReject" class="px-4 py-2 rounded-full text-sm font-semibold bg-white/10 hover:bg-white/20 border border-white/20 transition"><span lang="es">Rechazar</span><span lang="en">Decline</span></button>
+        <button id="cookieAccept" class="px-4 py-2 rounded-full text-sm font-bold bg-gold text-ocean-deep hover:bg-gold-deep hover:text-white transition"><span lang="es">Aceptar</span><span lang="en">Accept</span></button>
+      </div>
+    </div>
+  </div>
+
+
+  <script>
+    // Consentimiento de cookies + GA4 con consentimiento
+    (function(){
+      const KEY = 'cookieConsent';
+      const KEY_DATE = 'cookieConsentDate';
+      const GA_ID = '【G-XXXXXXXXXX】'; // Reemplazar por tu Measurement ID de GA4
+      function hasValidConsent(){
+        const c = localStorage.getItem(KEY);
+        const d = +localStorage.getItem(KEY_DATE) || 0;
+        if (!c || !d) return null; // no hay decisión
+        // expira a los 6 meses
+        if (Date.now() - d > 6*30*24*3600*1000) { localStorage.removeItem(KEY); localStorage.removeItem(KEY_DATE); return null; }
+        return c === 'yes';
+      }
+      function loadGA4(){
+        if (GA_ID.indexOf('XXX') > -1) return; // placeholder, no cargar
+        const s = document.createElement('script');
+        s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', GA_ID, { anonymize_ip: true });
+      }
+      const consent = hasValidConsent();
+      if (consent === null) {
+        // mostrar banner
+        const banner = document.getElementById('cookieBanner');
+        if (banner) banner.classList.remove('hidden');
+        const accept = document.getElementById('cookieAccept');
+        const reject = document.getElementById('cookieReject');
+        accept && accept.addEventListener('click', () => {
+          localStorage.setItem(KEY, 'yes'); localStorage.setItem(KEY_DATE, Date.now());
+          banner.classList.add('hidden'); loadGA4();
+        });
+        reject && reject.addEventListener('click', () => {
+          localStorage.setItem(KEY, 'no'); localStorage.setItem(KEY_DATE, Date.now());
+          banner.classList.add('hidden');
+        });
+      } else if (consent) {
+        loadGA4();
+      }
+    })();
+  </script>
+
+  <!-- Botón flotante WhatsApp -->
+  <div class="fixed right-4 sm:right-6 bottom-5 sm:bottom-6 z-[150]">
+    <a href="https://wa.me/50625801234?text=Hola%20Fundaci%C3%B3n%20Chibuz%C3%BA,%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n."
+       target="_blank" rel="noopener"
+       aria-label="Escríbenos por WhatsApp"
+       class="group flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white rounded-full shadow-2xl shadow-[#25D366]/40 transition-all duration-300 hover:scale-105">
+      <span class="w-12 h-12 sm:w-14 sm:h-14 flex items-center justify-center flex-shrink-0">
+        <svg viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7 sm:w-8 sm:h-8"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
+      </span>
+      <span class="hidden sm:block pr-5 font-semibold text-sm whitespace-nowrap"><span lang="es">Escríbenos</span><span lang="en">Chat with us</span></span>
+    </a>
+  </div>
+
+</body>
+  <!-- v20261204-speed-1796397989 -->
+  <!-- v20261204-speed2-1796398136 -->
+  <!-- v20261204-speed3-1796398333 -->
+  <!-- v20261204-asada-1796405363 -->
+  <!-- v20261204-apariencia-1796441236 -->
+  <!-- v20261204-no-videos-1796444231 -->
+  <!-- v20261204-rec-1796573336 -->
+  <!-- v20261206-seo-ux-1796573765 -->
+</html>

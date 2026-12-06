@@ -1,0 +1,37 @@
+# Privado: skills del agente (no publicar)
+skills/
+
+# Dependencias
+node_modules/
+
+# Secrets y credenciales (NUNCA commitear)
+.env
+.env.*
+!.env.example
+scripts/.netlify_token.txt
+scripts/.netlify_oauth.json
+scripts/.netlify_refresh.txt
+scripts/.netlify_deploy_url.txt
+scripts/.netlify_*.txt
+scripts/.netlify_*.json
+
+# Credenciales git/SSH
+.git-credentials
+.ssh/
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Build / cache
+.cache/
+.netlify/
+dist/
+*.log
+__pycache__/
+*.pyc

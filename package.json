@@ -1,0 +1,7 @@
+{
+  "name": "fundacion-chibuzu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio de la Fundación Chibuzú",
+  "engines": { "node": ">=18" }
+}
